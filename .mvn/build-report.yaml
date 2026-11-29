@@ -108,37 +108,6 @@ console:
   # (KEC 2026-11-28). They count, and gate nothing; a warning on neither list fails the gate.
   # The list only shrinks: take out an entry the receipt reports as not seen.
   outstanding:
-    - match: "Mockito is currently self-attaching"
-      issue: IKE-Network/ike-issues#1191
-      reason: >
-        tinkar-service's tests mock with Mockito, which attaches itself as an agent in every test
-        JVM. Load it as a -javaagent, or replace the mocks with the starter set in a memory-only
-        store.
-    - match: "A Java agent has been loaded dynamically"
-      issue: IKE-Network/ike-issues#1191
-      reason: The JDK's notice of Mockito attaching itself, with the three lines below.
-    - match: "If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading"
-      issue: IKE-Network/ike-issues#1191
-      reason: The JDK's notice of Mockito attaching itself.
-    - match: "If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage"
-      issue: IKE-Network/ike-issues#1191
-      reason: The JDK's notice of Mockito attaching itself.
-    - match: "Dynamic loading of agents will be disallowed by default in a future release"
-      issue: IKE-Network/ike-issues#1191
-      reason: The JDK's notice of Mockito attaching itself.
-    - match: "You are running with unsupported Java 27"
-      issue: IKE-Network/ike-issues#1191
-      reason: >
-        Lucene in a test JVM without -Dorg.apache.lucene.vectorization.upperJavaFeatureVersion=27:
-        komet-claude-plugin's unit tests, komet-desktop, komet-grpc-plugin, kb-validation.
-    - match: "INFO: Java vector incubator API enabled"
-      issue: IKE-Network/ike-issues#1191
-      reason: Lucene's notice through java.util.logging, in a test JVM whose logging is not routed to log4j.
-    - match: "[Fatal Error] :1:1: Content is not allowed in prolog."
-      issue: IKE-Network/ike-issues#1191
-      reason: >
-        Komet's clipboard decoder parses text that is not XML with the parser's default error
-        handler, which prints to stderr (KometClipboardTest).
     - match: "KlFieldFactory in dev.ikm.komet.layout.version.field has been deprecated"
       issue: IKE-Network/ike-issues#1191
       reason: kview still uses the deprecated factory, in 18 files.
@@ -153,7 +122,11 @@ console:
       reason: tinkar-bom inherits a repository its own POM does not declare.
     - match: "Discovered module-info.class. Shading will break its strong encapsulation."
       issue: IKE-Network/ike-issues#1191
-      reason: komet-grpc-plugin's shade does not leave module-info.class out.
+      reason: >
+        komet-grpc-plugin is a named module that shades grpc and Guava into its own jar, and the
+        shade plugin warns that this breaks the plugin module's strong encapsulation. Leaving the
+        dependencies' own module-info files out does not end it. Ending it means packaging grpc
+        another way, such as modules of their own in the plugin layer.
     - match: "JAR will be empty - no content was marked for inclusion!"
       issue: IKE-Network/ike-issues#1191
       reason: tinkar-core's integration module builds an empty jar.
