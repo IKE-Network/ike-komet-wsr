@@ -131,7 +131,7 @@ subprojects:
     description: >
       Standalone Spring Boot gRPC service exposing Tinkar APIs
     repo: https://github.com/icaglobal/tinkar-service.git
-    branch: feature/tinkar_service_starter_tests
+    branch: main
     sha: "3800878f83284dd56e05d5d258062bb441cd2f79"
     version: 1.0.5-SNAPSHOT
     groupId: dev.ikm.tinkar
