@@ -82,10 +82,14 @@ console:
         Maven 4 notes that server credentials from settings.xml are used
         for repositories declared in the POMs. That is how this build is
         set up on purpose.
-    - match: ".jreleaser/config.properties does not exist"
+    - match: "config.properties does not exist"
       reason: >
-        JReleaser looks for an optional per-user config file. Its
-        settings come from the POM and environment instead.
+        JReleaser looks for an optional per-user config file,
+        .jreleaser/config.properties in the user's home. Its settings
+        come from the POM and environment instead. The text stops short
+        of the folder because Windows prints the path with backslashes,
+        and a text with a forward slash missed it there (the Windows
+        installer of checkpoint main-20261203-171511).
     - match: "problem was encountered while building the effective model for"
       reason: >
         Maven's headline for a model problem. In this working set it is the
