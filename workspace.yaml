@@ -233,7 +233,7 @@ subprojects:
     description: >
       Conceptification, ANFication and semantic indexing of stamped documents (IKE-Network/ike-issues#1372)
     repo: https://github.com/komet-plugins/komet-text-knowledge-plugin.git
-    branch: main
+    branch: feature/document-journal
     sha: "650c70e468893025dc59adf2ba4659cdddbc4db8"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
@@ -254,7 +254,7 @@ subprojects:
     description: >
       The guided workflow as a Komet plugin: a named list of steps shown on a card beside the document the steps write, with rules that give each step's state (IKE-Network/ike-issues#1390)
     repo: https://github.com/komet-plugins/komet-guided-workflow-plugin.git
-    branch: main
+    branch: feature/document-journal
     sha: "eb34d07728a1c8ff30f5514245bcfaeeb3eecde7"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
