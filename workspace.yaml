@@ -25,7 +25,7 @@ subprojects:
     description: >
       Pandoc-style {.class #id} attribute extension for commonmark-java, aligned with AsciiDoc roles
     repo: https://github.com/ikmdev/ike-commonmark-attributes.git
-    branch: main
+    branch: feature/ui-driver
     sha: "e56d16b3c941818329d941ce23e11f90612138f0"
     version: 1.0.5-SNAPSHOT
     groupId: network.ike.platform
@@ -38,7 +38,7 @@ subprojects:
     description: >
       komet-claude-plugin subproject.
     repo: https://github.com/knowledge-graphlet/komet-claude-plugin.git
-    branch: main
+    branch: feature/ui-driver
     sha: "6c13a744b31d628a15313c6f17b70ddba14ee4f2"
     version: 7-SNAPSHOT
     groupId: network.ike.komet
@@ -63,7 +63,7 @@ subprojects:
       komet-example-rules-plugin subproject. Minimal RuleProvider rule-pack
       template (ike-issues#626).
     repo: https://github.com/knowledge-graphlet/komet-example-rules-plugin.git
-    branch: main
+    branch: feature/ui-driver
     sha: "6cf799a4ca166f7bd841a3aff69e2c983fa2b985"
     version: 6-SNAPSHOT
     groupId: network.ike.komet
@@ -83,7 +83,7 @@ subprojects:
       complex-concept clauses (supra-DL) that exceed OWL EL++, explicated to CQL
       (ike-issues#628).
     repo: https://github.com/knowledge-graphlet/complex-clause-plugin.git
-    branch: main
+    branch: feature/ui-driver
     sha: "40f4f5cf4a4338cb8c460aa385cac29f8c38ef12"
     version: 6-SNAPSHOT
     groupId: network.ike.komet
@@ -102,7 +102,7 @@ subprojects:
     description: >
       tinkar-schema subproject.
     repo: https://github.com/ikmdev/tinkar-schema.git
-    branch: main
+    branch: feature/ui-driver
     sha: "337a73cfdf6b86f58cce0f5928af54a5494a7866"
     version: 1.43.5-SNAPSHOT
     groupId: dev.ikm.tinkar
@@ -114,7 +114,7 @@ subprojects:
     description: >
       Chronology-store implementation of the IKE knowledge-pipeline SPI
     repo: https://github.com/IKE-Network/ike-knowledge-provider.git
-    branch: main
+    branch: feature/ui-driver
     sha: "f9515c697ab5b81371c9702ce887411778820cc3"
     version: "6"
     state: tag-aligned
@@ -131,7 +131,7 @@ subprojects:
     description: >
       Standalone Spring Boot gRPC service exposing Tinkar APIs
     repo: https://github.com/icaglobal/tinkar-service.git
-    branch: main
+    branch: feature/ui-driver
     sha: "3c6a0f87be27a3492e26928a20d2e7c68dbcd856"
     version: 1.0.5-SNAPSHOT
     groupId: dev.ikm.tinkar
@@ -154,7 +154,7 @@ subprojects:
     description: >
       gRPC-backed datastore and search provider for Komet
     repo: https://github.com/icaglobal/komet-grpc-plugin.git
-    branch: main
+    branch: feature/ui-driver
     sha: "11cd063e7e7ba00a03ada46d9006c85a24986b2c"
     version: 6-SNAPSHOT
     groupId: network.ike.komet
@@ -174,7 +174,7 @@ subprojects:
     description: >
       ikm-reasoner subproject.
     repo: https://github.com/ikmdev/ikm-reasoner.git
-    branch: main
+    branch: feature/ui-driver
     sha: "d7a77af0e33bcb2694cbd11b68b0311dd5789b6f"
     version: 0.40.1-SNAPSHOT
     groupId: dev.ikm.elk
@@ -185,7 +185,7 @@ subprojects:
     description: >
       The sequential (32-bit) spined-array store as a Komet plugin, kept so a store on disk can be opened and migrated to the 64-bit store (ike-issues#1313)
     repo: https://github.com/komet-plugins/komet-sequential-store-plugin.git
-    branch: main
+    branch: feature/ui-driver
     sha: "4e1bf391d68533f0e8aabf19a3eb32bdc2e82fd9"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
@@ -201,7 +201,7 @@ subprojects:
     description: >
       The stamped document as a Komet plugin: AsciiDoc documents in git, read and edited line by line with each line's STAMP, on a block surface that pages and prints (ike-issues#1351)
     repo: https://github.com/komet-plugins/komet-stamped-document-plugin.git
-    branch: main
+    branch: feature/ui-driver
     sha: "e0359530b3111661f1ec32e0c9e6d898b1114393"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
@@ -222,7 +222,7 @@ subprojects:
     description: >
       Add Komet Web
     repo: https://github.com/icaglobal/komet-web.git
-    branch: main
+    branch: feature/ui-driver
     sha: "8122b5fa2ef0847661b9329a8128fd2a45c76d0b"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
@@ -233,7 +233,7 @@ subprojects:
     description: >
       Conceptification, ANFication and semantic indexing of stamped documents (IKE-Network/ike-issues#1372)
     repo: https://github.com/komet-plugins/komet-text-knowledge-plugin.git
-    branch: main
+    branch: feature/ui-driver
     sha: "650c70e468893025dc59adf2ba4659cdddbc4db8"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
@@ -254,7 +254,7 @@ subprojects:
     description: >
       The guided workflow as a Komet plugin: a named list of steps shown on a card beside the document the steps write, with rules that give each step's state (IKE-Network/ike-issues#1390)
     repo: https://github.com/komet-plugins/komet-guided-workflow-plugin.git
-    branch: main
+    branch: feature/ui-driver
     sha: "eb34d07728a1c8ff30f5514245bcfaeeb3eecde7"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
@@ -277,7 +277,7 @@ subprojects:
     description: >
       komet-bom subproject.
     repo: https://github.com/ikmdev/komet-bom.git
-    branch: main
+    branch: feature/ui-driver
     sha: "cbc8ebbfa7e00932f80b426eafd3d965e9a7ada6"
     version: 3.0.12-SNAPSHOT
     groupId: dev.ikm.komet
@@ -288,7 +288,7 @@ subprojects:
     description: >
       tinkar-core subproject.
     repo: https://github.com/ikmdev/tinkar-core.git
-    branch: main
+    branch: feature/ui-driver
     sha: "34aa3dec4cc2865e30246c6ba8dba7a8bc425180"
     version: 1.127.7-SNAPSHOT
     groupId: dev.ikm.tinkar
@@ -306,7 +306,7 @@ subprojects:
     description: >
       rocks-kb subproject.
     repo: https://github.com/ikmdev/rocks-kb.git
-    branch: main
+    branch: feature/ui-driver
     sha: "38672d36b814f9358d94bf7d86917853b40df1e2"
     version: 0.1.5-SNAPSHOT
     groupId: dev.ikm.ike
@@ -326,7 +326,7 @@ subprojects:
     description: >
       komet subproject.
     repo: https://github.com/ikmdev/komet.git
-    branch: main
+    branch: feature/ui-driver
     sha: "58f8a35530b6179441037d872e17c5a777aa6615"
     version: 1.59.5-SNAPSHOT
     groupId: dev.ikm.komet
@@ -341,7 +341,7 @@ subprojects:
     description: >
       komet-desktop subproject.
     repo: https://github.com/ikmdev/komet-desktop.git
-    branch: main
+    branch: feature/ui-driver
     sha: "84abc1b90555d17960934c0483e1eeaa1fec0fbe"
     version: 3.0.6-SNAPSHOT
     groupId: dev.ikm.komet
