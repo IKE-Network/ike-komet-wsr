@@ -24,7 +24,7 @@ measures:
       tuning to ratchet in.
 accepted:
   - key: model-problem/bom-import-from-reactor
-    count: 11
+    count: 13
     reason: >
       The workspace BOM (komet-bom) is a living member of the working
       set — accepted by design (IKE-WORKSPACE.md, ike-issues#977).
@@ -35,7 +35,10 @@ accepted:
       tinkar-composer left the working set (2026-10-05).
       Ten again with komet-sequential-store-plugin (2026-10-23,
       ike-issues#1313). Eleven with komet-stamped-document-plugin
-      (2026-11-07, ike-issues#1351).
+      (2026-11-07, ike-issues#1351). Twelve with
+      komet-text-knowledge-plugin (2026-11-13, ike-issues#1372).
+      Thirteen with komet-guided-workflow-plugin (2026-11-16,
+      ike-issues#1390).
     since: 2026-08-11
 # Console warnings matching these texts are shown but not counted.
 console:
@@ -74,24 +77,19 @@ console:
       reason: >
         Problems in the published POMs of the springdoc dependency, met
         while collecting dependencies. Third-party; not fixable here.
-    - match: "an error occurred while attempting to obtain endpoint for listener 'ClientCallsAuxiliary'"
-      reason: >
-        macOS 26 prints this NSXPCSharedListener error when a JVM starts
-        the native JavaFX toolkit for a user with no login session, as the
-        tabula TeamCity agent's LaunchDaemon user has none (2026-11-07).
-        Tests that only need the FX thread run under Monocle headless
-        (HeadlessFx) and print nothing; the render-critical ones
-        (PageDiagramIT, PageInlineIT, PageTableIT, komet-claude-plugin)
-        keep the native toolkit and print it once per JVM. Harmless.
     - match: "although no repository or mirror with this id is declared in settings"
       reason: >
         Maven 4 notes that server credentials from settings.xml are used
         for repositories declared in the POMs. That is how this build is
         set up on purpose.
-    - match: ".jreleaser/config.properties does not exist"
+    - match: "config.properties does not exist"
       reason: >
-        JReleaser looks for an optional per-user config file. Its
-        settings come from the POM and environment instead.
+        JReleaser looks for an optional per-user config file,
+        .jreleaser/config.properties in the user's home. Its settings
+        come from the POM and environment instead. The text stops short
+        of the folder because Windows prints the path with backslashes,
+        and a text with a forward slash missed it there (the Windows
+        installer of checkpoint main-20261203-171511).
     - match: "problem was encountered while building the effective model for"
       reason: >
         Maven's headline for a model problem. In this working set it is the
@@ -110,3 +108,29 @@ console:
       reason: Maven's boilerplate under the model-problem headlines above.
     - match: "future Maven versions might no longer support building such malformed projects"
       reason: Maven's boilerplate under the model-problem headlines above.
+  # Warnings that can be removed and have not been yet, each with the issue that will remove it
+  # (KEC 2026-11-28). They count, and gate nothing; a warning on neither list fails the gate.
+  # The list only shrinks: take out an entry the receipt reports as not seen.
+  outstanding:
+    - match: "KlFieldFactory in dev.ikm.komet.layout.version.field has been deprecated"
+      issue: IKE-Network/ike-issues#1191
+      reason: kview still uses the deprecated factory, in 18 files.
+    - match: "in ReasonerStateAccessor has been deprecated"
+      issue: IKE-Network/ike-issues#1191
+      reason: elk-reasoner's tests call deprecated methods of the reasoner state.
+    - match: "Rule has been deprecated"
+      issue: IKE-Network/ike-issues#1191
+      reason: elk-reasoner's tests call deprecated getters of the saturation rules.
+    - match: "Consumer POM for dev.ikm.tinkar:tinkar-bom"
+      issue: IKE-Network/ike-issues#1191
+      reason: tinkar-bom inherits a repository its own POM does not declare.
+    - match: "Discovered module-info.class. Shading will break its strong encapsulation."
+      issue: IKE-Network/ike-issues#1191
+      reason: >
+        komet-grpc-plugin is a named module that shades grpc and Guava into its own jar, and the
+        shade plugin warns that this breaks the plugin module's strong encapsulation. Leaving the
+        dependencies' own module-info files out does not end it. Ending it means packaging grpc
+        another way, such as modules of their own in the plugin layer.
+    - match: "JAR will be empty - no content was marked for inclusion!"
+      issue: IKE-Network/ike-issues#1191
+      reason: tinkar-core's integration module builds an empty jar.
