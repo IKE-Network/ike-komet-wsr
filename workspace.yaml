@@ -288,7 +288,7 @@ subprojects:
     description: >
       tinkar-core subproject.
     repo: https://github.com/ikmdev/tinkar-core.git
-    branch: main
+    branch: feature/gsrs_shared_rxcui
     sha: "34aa3dec4cc2865e30246c6ba8dba7a8bc425180"
     version: 1.127.7-SNAPSHOT
     groupId: dev.ikm.tinkar
