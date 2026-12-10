@@ -25,7 +25,7 @@ subprojects:
     description: >
       Pandoc-style {.class #id} attribute extension for commonmark-java, aligned with AsciiDoc roles
     repo: https://github.com/ikmdev/ike-commonmark-attributes.git
-    branch: main
+    branch: feature/mac-app-menu
     sha: "691a9c673237937d0e59039ed6de14f9e27c2cce"
     version: 1.0.5-SNAPSHOT
     groupId: network.ike.platform
@@ -38,7 +38,7 @@ subprojects:
     description: >
       komet-claude-plugin subproject.
     repo: https://github.com/knowledge-graphlet/komet-claude-plugin.git
-    branch: main
+    branch: feature/mac-app-menu
     sha: "575287a2f3161d62859ece7559182ddc952a39d1"
     version: 7-SNAPSHOT
     groupId: network.ike.komet
@@ -63,7 +63,7 @@ subprojects:
       komet-example-rules-plugin subproject. Minimal RuleProvider rule-pack
       template (ike-issues#626).
     repo: https://github.com/knowledge-graphlet/komet-example-rules-plugin.git
-    branch: main
+    branch: feature/mac-app-menu
     sha: "69849367093d8e9164fd23ec8f3800c144fe34e9"
     version: 6-SNAPSHOT
     groupId: network.ike.komet
@@ -83,7 +83,7 @@ subprojects:
       complex-concept clauses (supra-DL) that exceed OWL EL++, explicated to CQL
       (ike-issues#628).
     repo: https://github.com/knowledge-graphlet/complex-clause-plugin.git
-    branch: main
+    branch: feature/mac-app-menu
     sha: "11a04ef4aa2c6420bc30d6de2db7d614213679eb"
     version: 6-SNAPSHOT
     groupId: network.ike.komet
@@ -102,7 +102,7 @@ subprojects:
     description: >
       tinkar-schema subproject.
     repo: https://github.com/ikmdev/tinkar-schema.git
-    branch: main
+    branch: feature/mac-app-menu
     sha: "d95b372e8f8ab5d5cf86c2dbec6fcda63ea27f5b"
     version: 1.43.5-SNAPSHOT
     groupId: dev.ikm.tinkar
@@ -114,7 +114,7 @@ subprojects:
     description: >
       Chronology-store implementation of the IKE knowledge-pipeline SPI
     repo: https://github.com/IKE-Network/ike-knowledge-provider.git
-    branch: main
+    branch: feature/mac-app-menu
     sha: "d78f5bd444c5c4a21bbf03d508526c1f48583ad0"
     version: "6"
     state: tag-aligned
@@ -131,7 +131,7 @@ subprojects:
     description: >
       Standalone Spring Boot gRPC service exposing Tinkar APIs
     repo: https://github.com/icaglobal/tinkar-service.git
-    branch: main
+    branch: feature/mac-app-menu
     sha: "a5a78af39aaa1a30b9231374523479f313fd67cf"
     version: 1.0.5-SNAPSHOT
     groupId: dev.ikm.tinkar
@@ -154,7 +154,7 @@ subprojects:
     description: >
       gRPC-backed datastore and search provider for Komet
     repo: https://github.com/icaglobal/komet-grpc-plugin.git
-    branch: main
+    branch: feature/mac-app-menu
     sha: "2e24e745b279d5352ee8360b1776c0d215d5e8af"
     version: 6-SNAPSHOT
     groupId: network.ike.komet
@@ -174,7 +174,7 @@ subprojects:
     description: >
       ikm-reasoner subproject.
     repo: https://github.com/ikmdev/ikm-reasoner.git
-    branch: main
+    branch: feature/mac-app-menu
     sha: "c5f34c0213502e3e584f53df79ad2e0fefc4d270"
     version: 0.40.1-SNAPSHOT
     groupId: dev.ikm.elk
@@ -185,7 +185,7 @@ subprojects:
     description: >
       The sequential (32-bit) spined-array store as a Komet plugin, kept so a store on disk can be opened and migrated to the 64-bit store (ike-issues#1313)
     repo: https://github.com/komet-plugins/komet-sequential-store-plugin.git
-    branch: main
+    branch: feature/mac-app-menu
     sha: "3b63490bd321faca08ae594a5344201bece4fe0e"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
@@ -201,7 +201,7 @@ subprojects:
     description: >
       The stamped document as a Komet plugin: AsciiDoc documents in git, read and edited line by line with each line's STAMP, on a block surface that pages and prints (ike-issues#1351)
     repo: https://github.com/komet-plugins/komet-stamped-document-plugin.git
-    branch: main
+    branch: feature/mac-app-menu
     sha: "24357475c6128e05131b7e2726585c3a03387297"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
@@ -222,7 +222,7 @@ subprojects:
     description: >
       Add Komet Web
     repo: https://github.com/icaglobal/komet-web.git
-    branch: main
+    branch: feature/mac-app-menu
     sha: "0a6302f0939399b6187a626bef34dbdc99ec7434"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
@@ -233,7 +233,7 @@ subprojects:
     description: >
       Conceptification, ANFication and semantic indexing of stamped documents (IKE-Network/ike-issues#1372)
     repo: https://github.com/komet-plugins/komet-text-knowledge-plugin.git
-    branch: main
+    branch: feature/mac-app-menu
     sha: "989a417b1505aa4e69c2dab9a887c3e4caf63c18"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
@@ -254,7 +254,7 @@ subprojects:
     description: >
       The guided workflow as a Komet plugin: a named list of steps shown on a card beside the document the steps write, with rules that give each step's state (IKE-Network/ike-issues#1390)
     repo: https://github.com/komet-plugins/komet-guided-workflow-plugin.git
-    branch: main
+    branch: feature/mac-app-menu
     sha: "8382627ea503b0d0472e914269f2d50888e69b89"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
@@ -277,7 +277,7 @@ subprojects:
     description: >
       komet-bom subproject.
     repo: https://github.com/ikmdev/komet-bom.git
-    branch: main
+    branch: feature/mac-app-menu
     sha: "33251a2cb846c24def1935ad594c69b4a839ec73"
     version: 3.0.12-SNAPSHOT
     groupId: dev.ikm.komet
@@ -288,7 +288,7 @@ subprojects:
     description: >
       tinkar-core subproject.
     repo: https://github.com/ikmdev/tinkar-core.git
-    branch: main
+    branch: feature/mac-app-menu
     sha: "e55ac4afdb24aba81394b20949837d2ff2323019"
     version: 1.127.7-SNAPSHOT
     groupId: dev.ikm.tinkar
@@ -306,7 +306,7 @@ subprojects:
     description: >
       rocks-kb subproject.
     repo: https://github.com/ikmdev/rocks-kb.git
-    branch: main
+    branch: feature/mac-app-menu
     sha: "c80166b387c0e1b6c9eb4a6b3c0bffb2bf80de5d"
     version: 0.1.5-SNAPSHOT
     groupId: dev.ikm.ike
@@ -326,7 +326,7 @@ subprojects:
     description: >
       komet subproject.
     repo: https://github.com/ikmdev/komet.git
-    branch: main
+    branch: feature/mac-app-menu
     sha: "fd35d6645ce17cb79663298fe204d6bdd6cb492f"
     version: 1.59.5-SNAPSHOT
     groupId: dev.ikm.komet
@@ -341,7 +341,7 @@ subprojects:
     description: >
       komet-desktop subproject.
     repo: https://github.com/ikmdev/komet-desktop.git
-    branch: main
+    branch: feature/mac-app-menu
     sha: "4ec3f6dce91013c77e359c6b9a8dec95c5533b90"
     version: 3.0.6-SNAPSHOT
     groupId: dev.ikm.komet
