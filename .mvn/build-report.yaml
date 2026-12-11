@@ -54,6 +54,13 @@ console:
         printed once per package in every JVM where class-path code uses
         them, as tests on the class path do; no property turns it off. The
         named-module counterpart is the JVM notice above.
+    - match: "Setting PULSE_DURATION to"
+      reason: >
+        JavaFX's notice that the system property javafx.animation.pulse
+        set its pulse rate, printed on stderr in the JVM of a test class
+        that sets it (DocumentGoToSlowPassesIT in
+        komet-stamped-document-plugin runs at four layout passes a second,
+        2026-12-11); no property turns it off.
     - match: "WARNING: signed modular JAR"
       reason: >
         jlink cannot carry JAR signatures into a runtime image and drops
