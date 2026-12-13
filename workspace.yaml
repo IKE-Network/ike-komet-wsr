@@ -26,7 +26,7 @@ subprojects:
       Pandoc-style {.class #id} attribute extension for commonmark-java, aligned with AsciiDoc roles
     repo: https://github.com/ikmdev/ike-commonmark-attributes.git
     branch: main
-    sha: "691a9c673237937d0e59039ed6de14f9e27c2cce"
+    sha: "db6c7bd5ac0ca5ad1299c8b63b6ec20b1b3e59fb"
     version: 1.0.5-SNAPSHOT
     groupId: network.ike.platform
     # ── managed: depends-on is derived from POMs by ws goals; build edges are machine-owned, other relationships are preserved (ike-issues#964) ──
@@ -39,7 +39,7 @@ subprojects:
       komet-claude-plugin subproject.
     repo: https://github.com/knowledge-graphlet/komet-claude-plugin.git
     branch: main
-    sha: "a67c16c9fcde9b2370cc84c2e66795aefa099646"
+    sha: "8570c6daa6e11b52fa3772e6a22246a925cdb73a"
     version: 7-SNAPSHOT
     groupId: network.ike.komet
     # ── managed: depends-on is derived from POMs by ws goals; build edges are machine-owned, other relationships are preserved (ike-issues#964) ──
@@ -64,7 +64,7 @@ subprojects:
       template (ike-issues#626).
     repo: https://github.com/knowledge-graphlet/komet-example-rules-plugin.git
     branch: main
-    sha: "69849367093d8e9164fd23ec8f3800c144fe34e9"
+    sha: "e55fe3b0fc60b0eeeced1730031e8678de92b929"
     version: 6-SNAPSHOT
     groupId: network.ike.komet
     # ── managed: depends-on is derived from POMs by ws goals; build edges are machine-owned, other relationships are preserved (ike-issues#964) ──
@@ -84,7 +84,7 @@ subprojects:
       (ike-issues#628).
     repo: https://github.com/knowledge-graphlet/complex-clause-plugin.git
     branch: main
-    sha: "11a04ef4aa2c6420bc30d6de2db7d614213679eb"
+    sha: "2c2fad26a6113123f54e54c5dc854ad5571b06d8"
     version: 6-SNAPSHOT
     groupId: network.ike.komet
     # ── managed: depends-on is derived from POMs by ws goals; build edges are machine-owned, other relationships are preserved (ike-issues#964) ──
@@ -103,7 +103,7 @@ subprojects:
       tinkar-schema subproject.
     repo: https://github.com/ikmdev/tinkar-schema.git
     branch: main
-    sha: "d95b372e8f8ab5d5cf86c2dbec6fcda63ea27f5b"
+    sha: "8590209b877c6e8942481d8db7831377492c0043"
     version: 1.43.5-SNAPSHOT
     groupId: dev.ikm.tinkar
     # ── managed: depends-on is derived from POMs by ws goals; build edges are machine-owned, other relationships are preserved (ike-issues#964) ──
@@ -115,7 +115,7 @@ subprojects:
       Chronology-store implementation of the IKE knowledge-pipeline SPI
     repo: https://github.com/IKE-Network/ike-knowledge-provider.git
     branch: main
-    sha: "d78f5bd444c5c4a21bbf03d508526c1f48583ad0"
+    sha: "4f94219b8f52f2f2c70cfb5eb6db597fa94ba2d7"
     version: "6"
     state: tag-aligned
     kind: release
@@ -132,7 +132,7 @@ subprojects:
       Standalone Spring Boot gRPC service exposing Tinkar APIs
     repo: https://github.com/icaglobal/tinkar-service.git
     branch: main
-    sha: "a5a78af39aaa1a30b9231374523479f313fd67cf"
+    sha: "9042f9a9f7d97296095b778ace188e71029f27ec"
     version: 1.0.5-SNAPSHOT
     groupId: dev.ikm.tinkar
     # ── managed: depends-on is derived from POMs by ws goals; build edges are machine-owned, other relationships are preserved (ike-issues#964) ──
@@ -155,7 +155,7 @@ subprojects:
       gRPC-backed datastore and search provider for Komet
     repo: https://github.com/icaglobal/komet-grpc-plugin.git
     branch: main
-    sha: "2e24e745b279d5352ee8360b1776c0d215d5e8af"
+    sha: "00217eb145931e3c1f9369c6b56081122cf4ebbe"
     version: 6-SNAPSHOT
     groupId: network.ike.komet
     # ── managed: depends-on is derived from POMs by ws goals; build edges are machine-owned, other relationships are preserved (ike-issues#964) ──
@@ -175,7 +175,7 @@ subprojects:
       ikm-reasoner subproject.
     repo: https://github.com/ikmdev/ikm-reasoner.git
     branch: main
-    sha: "c5f34c0213502e3e584f53df79ad2e0fefc4d270"
+    sha: "0d2d7a09ee079456230e8a395e6d10e22560894e"
     version: 0.40.1-SNAPSHOT
     groupId: dev.ikm.elk
     # ── managed: depends-on is derived from POMs by ws goals; build edges are machine-owned, other relationships are preserved (ike-issues#964) ──
@@ -186,7 +186,7 @@ subprojects:
       The sequential (32-bit) spined-array store as a Komet plugin, kept so a store on disk can be opened and migrated to the 64-bit store (ike-issues#1313)
     repo: https://github.com/komet-plugins/komet-sequential-store-plugin.git
     branch: main
-    sha: "3b63490bd321faca08ae594a5344201bece4fe0e"
+    sha: "a1a161cab49cf0ad548cab21cb3e7f080968349f"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
     # ── managed: depends-on is derived from POMs by ws goals; build edges are machine-owned, other relationships are preserved (ike-issues#964) ──
@@ -202,7 +202,7 @@ subprojects:
       The stamped document as a Komet plugin: AsciiDoc documents in git, read and edited line by line with each line's STAMP, on a block surface that pages and prints (ike-issues#1351)
     repo: https://github.com/komet-plugins/komet-stamped-document-plugin.git
     branch: main
-    sha: "41c3427395c76283b68c000270221bc8a35d0dee"
+    sha: "a9fcf9c0b0e4a445e902aacd80367ea86d63bc58"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
     # ── managed: depends-on is derived from POMs by ws goals; build edges are machine-owned, other relationships are preserved (ike-issues#964) ──
@@ -223,7 +223,7 @@ subprojects:
       Add Komet Web
     repo: https://github.com/icaglobal/komet-web.git
     branch: main
-    sha: "0a6302f0939399b6187a626bef34dbdc99ec7434"
+    sha: "06cf65fd41162a9f1762edc2af5f5059b933da19"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
     # ── managed: depends-on is derived from POMs by ws goals; build edges are machine-owned, other relationships are preserved (ike-issues#964) ──
@@ -234,7 +234,7 @@ subprojects:
       Conceptification, ANFication and semantic indexing of stamped documents (IKE-Network/ike-issues#1372)
     repo: https://github.com/komet-plugins/komet-text-knowledge-plugin.git
     branch: main
-    sha: "989a417b1505aa4e69c2dab9a887c3e4caf63c18"
+    sha: "ce0f2037b1b897a360c259060ec8cd4e2e099bc7"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
     # ── managed: depends-on is derived from POMs by ws goals; build edges are machine-owned, other relationships are preserved (ike-issues#964) ──
@@ -255,7 +255,7 @@ subprojects:
       The guided workflow as a Komet plugin: a named list of steps shown on a card beside the document the steps write, with rules that give each step's state (IKE-Network/ike-issues#1390)
     repo: https://github.com/komet-plugins/komet-guided-workflow-plugin.git
     branch: main
-    sha: "8382627ea503b0d0472e914269f2d50888e69b89"
+    sha: "e4b424d75169442e2d21e6e95300cdfd99d5d139"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
     # ── managed: depends-on is derived from POMs by ws goals; build edges are machine-owned, other relationships are preserved (ike-issues#964) ──
@@ -278,7 +278,7 @@ subprojects:
       komet-bom subproject.
     repo: https://github.com/ikmdev/komet-bom.git
     branch: main
-    sha: "33251a2cb846c24def1935ad594c69b4a839ec73"
+    sha: "999473143d67e67fc1fb370f13b2a3d1e8cf53f0"
     version: 3.0.12-SNAPSHOT
     groupId: dev.ikm.komet
     # ── managed: depends-on is derived from POMs by ws goals; build edges are machine-owned, other relationships are preserved (ike-issues#964) ──
@@ -289,7 +289,7 @@ subprojects:
       tinkar-core subproject.
     repo: https://github.com/ikmdev/tinkar-core.git
     branch: main
-    sha: "e55ac4afdb24aba81394b20949837d2ff2323019"
+    sha: "21314b321e7b17c7965206aef416322e5777db97"
     version: 1.127.7-SNAPSHOT
     groupId: dev.ikm.tinkar
     # ── managed: depends-on is derived from POMs by ws goals; build edges are machine-owned, other relationships are preserved (ike-issues#964) ──
@@ -307,7 +307,7 @@ subprojects:
       rocks-kb subproject.
     repo: https://github.com/ikmdev/rocks-kb.git
     branch: main
-    sha: "c80166b387c0e1b6c9eb4a6b3c0bffb2bf80de5d"
+    sha: "e15f556dced6cab0929633b6cb7e0d7edf80c1a9"
     version: 0.1.5-SNAPSHOT
     groupId: dev.ikm.ike
     # ── managed: depends-on is derived from POMs by ws goals; build edges are machine-owned, other relationships are preserved (ike-issues#964) ──
@@ -327,7 +327,7 @@ subprojects:
       komet subproject.
     repo: https://github.com/ikmdev/komet.git
     branch: main
-    sha: "92fac70de1a3b446d75022a7e21be7302f493854"
+    sha: "81cb96653d70ef1b4fd5f42aabdf31bfa0cd08ef"
     version: 1.59.5-SNAPSHOT
     groupId: dev.ikm.komet
     # ── managed: depends-on is derived from POMs by ws goals; build edges are machine-owned, other relationships are preserved (ike-issues#964) ──
@@ -342,7 +342,7 @@ subprojects:
       komet-desktop subproject.
     repo: https://github.com/ikmdev/komet-desktop.git
     branch: main
-    sha: "f5acd41bbce830934ee26b9712f12eac0ea94e56"
+    sha: "5cfd4ae8094a89dc50b203d0a7f4d4f828a5efb7"
     version: 3.0.6-SNAPSHOT
     groupId: dev.ikm.komet
     # ── managed: depends-on is derived from POMs by ws goals; build edges are machine-owned, other relationships are preserved (ike-issues#964) ──
