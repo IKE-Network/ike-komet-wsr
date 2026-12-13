@@ -40,7 +40,7 @@
     <extension>
         <groupId>network.ike.tooling</groupId>
         <artifactId>ike-build-report-extension</artifactId>
-        <version>286</version>
+        <version>287</version>
     </extension>
     <extension>
         <groupId>network.ike.tooling</groupId>
