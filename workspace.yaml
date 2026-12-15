@@ -25,7 +25,7 @@ subprojects:
     description: >
       Pandoc-style {.class #id} attribute extension for commonmark-java, aligned with AsciiDoc roles
     repo: https://github.com/ikmdev/ike-commonmark-attributes.git
-    branch: feature/incremental-reasoner
+    branch: main
     sha: "db6c7bd5ac0ca5ad1299c8b63b6ec20b1b3e59fb"
     version: 1.0.5-SNAPSHOT
     groupId: network.ike.platform
@@ -38,7 +38,7 @@ subprojects:
     description: >
       komet-claude-plugin subproject.
     repo: https://github.com/knowledge-graphlet/komet-claude-plugin.git
-    branch: feature/incremental-reasoner
+    branch: main
     sha: "0b7701fa8eafd5f2cd91320f4c3a91640daef771"
     version: 7-SNAPSHOT
     groupId: network.ike.komet
@@ -63,7 +63,7 @@ subprojects:
       komet-example-rules-plugin subproject. Minimal RuleProvider rule-pack
       template (ike-issues#626).
     repo: https://github.com/knowledge-graphlet/komet-example-rules-plugin.git
-    branch: feature/incremental-reasoner
+    branch: main
     sha: "e55fe3b0fc60b0eeeced1730031e8678de92b929"
     version: 6-SNAPSHOT
     groupId: network.ike.komet
@@ -83,7 +83,7 @@ subprojects:
       complex-concept clauses (supra-DL) that exceed OWL EL++, explicated to CQL
       (ike-issues#628).
     repo: https://github.com/knowledge-graphlet/complex-clause-plugin.git
-    branch: feature/incremental-reasoner
+    branch: main
     sha: "2c2fad26a6113123f54e54c5dc854ad5571b06d8"
     version: 6-SNAPSHOT
     groupId: network.ike.komet
@@ -102,7 +102,7 @@ subprojects:
     description: >
       tinkar-schema subproject.
     repo: https://github.com/ikmdev/tinkar-schema.git
-    branch: feature/incremental-reasoner
+    branch: main
     sha: "8590209b877c6e8942481d8db7831377492c0043"
     version: 1.43.5-SNAPSHOT
     groupId: dev.ikm.tinkar
@@ -114,7 +114,7 @@ subprojects:
     description: >
       Chronology-store implementation of the IKE knowledge-pipeline SPI
     repo: https://github.com/IKE-Network/ike-knowledge-provider.git
-    branch: feature/incremental-reasoner
+    branch: main
     sha: "4f94219b8f52f2f2c70cfb5eb6db597fa94ba2d7"
     version: "6"
     state: tag-aligned
@@ -131,7 +131,7 @@ subprojects:
     description: >
       Standalone Spring Boot gRPC service exposing Tinkar APIs
     repo: https://github.com/icaglobal/tinkar-service.git
-    branch: feature/incremental-reasoner
+    branch: main
     sha: "9042f9a9f7d97296095b778ace188e71029f27ec"
     version: 1.0.5-SNAPSHOT
     groupId: dev.ikm.tinkar
@@ -154,7 +154,7 @@ subprojects:
     description: >
       gRPC-backed datastore and search provider for Komet
     repo: https://github.com/icaglobal/komet-grpc-plugin.git
-    branch: feature/incremental-reasoner
+    branch: main
     sha: "00217eb145931e3c1f9369c6b56081122cf4ebbe"
     version: 6-SNAPSHOT
     groupId: network.ike.komet
@@ -174,7 +174,7 @@ subprojects:
     description: >
       ikm-reasoner subproject.
     repo: https://github.com/ikmdev/ikm-reasoner.git
-    branch: feature/incremental-reasoner
+    branch: main
     sha: "0d2d7a09ee079456230e8a395e6d10e22560894e"
     version: 0.40.1-SNAPSHOT
     groupId: dev.ikm.elk
@@ -185,7 +185,7 @@ subprojects:
     description: >
       The sequential (32-bit) spined-array store as a Komet plugin, kept so a store on disk can be opened and migrated to the 64-bit store (ike-issues#1313)
     repo: https://github.com/komet-plugins/komet-sequential-store-plugin.git
-    branch: feature/incremental-reasoner
+    branch: main
     sha: "a1a161cab49cf0ad548cab21cb3e7f080968349f"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
@@ -201,7 +201,7 @@ subprojects:
     description: >
       The stamped document as a Komet plugin: AsciiDoc documents in git, read and edited line by line with each line's STAMP, on a block surface that pages and prints (ike-issues#1351)
     repo: https://github.com/komet-plugins/komet-stamped-document-plugin.git
-    branch: feature/incremental-reasoner
+    branch: main
     sha: "72274b39ff27241f1547eff3396d6992596c49ef"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
@@ -222,7 +222,7 @@ subprojects:
     description: >
       Add Komet Web
     repo: https://github.com/icaglobal/komet-web.git
-    branch: feature/incremental-reasoner
+    branch: main
     sha: "06cf65fd41162a9f1762edc2af5f5059b933da19"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
@@ -233,7 +233,7 @@ subprojects:
     description: >
       Conceptification, ANFication and semantic indexing of stamped documents (IKE-Network/ike-issues#1372)
     repo: https://github.com/komet-plugins/komet-text-knowledge-plugin.git
-    branch: feature/incremental-reasoner
+    branch: main
     sha: "ce0f2037b1b897a360c259060ec8cd4e2e099bc7"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
@@ -254,7 +254,7 @@ subprojects:
     description: >
       The guided workflow as a Komet plugin: a named list of steps shown on a card beside the document the steps write, with rules that give each step's state (IKE-Network/ike-issues#1390)
     repo: https://github.com/komet-plugins/komet-guided-workflow-plugin.git
-    branch: feature/incremental-reasoner
+    branch: main
     sha: "e4b424d75169442e2d21e6e95300cdfd99d5d139"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
@@ -277,7 +277,7 @@ subprojects:
     description: >
       komet-bom subproject.
     repo: https://github.com/ikmdev/komet-bom.git
-    branch: feature/incremental-reasoner
+    branch: main
     sha: "2742f5788145efa0a9c88b5b034a8d33ec8db2d2"
     version: 3.0.12-SNAPSHOT
     groupId: dev.ikm.komet
@@ -288,7 +288,7 @@ subprojects:
     description: >
       tinkar-core subproject.
     repo: https://github.com/ikmdev/tinkar-core.git
-    branch: feature/incremental-reasoner
+    branch: main
     sha: "a249bbe1c2fafa21a40c1d72bff922a63b9202f5"
     version: 1.127.7-SNAPSHOT
     groupId: dev.ikm.tinkar
@@ -306,7 +306,7 @@ subprojects:
     description: >
       rocks-kb subproject.
     repo: https://github.com/ikmdev/rocks-kb.git
-    branch: feature/incremental-reasoner
+    branch: main
     sha: "e15f556dced6cab0929633b6cb7e0d7edf80c1a9"
     version: 0.1.5-SNAPSHOT
     groupId: dev.ikm.ike
@@ -326,7 +326,7 @@ subprojects:
     description: >
       komet subproject.
     repo: https://github.com/ikmdev/komet.git
-    branch: feature/incremental-reasoner
+    branch: main
     sha: "3ec2a139fc158c9498af58a4d6e047c4985c4d46"
     version: 1.59.5-SNAPSHOT
     groupId: dev.ikm.komet
@@ -341,7 +341,7 @@ subprojects:
     description: >
       komet-desktop subproject.
     repo: https://github.com/ikmdev/komet-desktop.git
-    branch: feature/incremental-reasoner
+    branch: main
     sha: "da77fdb5f39fd57dd018270c061138f94a39bbfe"
     version: 3.0.6-SNAPSHOT
     groupId: dev.ikm.komet
