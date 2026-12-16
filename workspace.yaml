@@ -115,7 +115,7 @@ subprojects:
       Chronology-store implementation of the IKE knowledge-pipeline SPI
     repo: https://github.com/IKE-Network/ike-knowledge-provider.git
     branch: main
-    sha: "fcbf60a319b6219f505ebf35fa0f41bba92e903a"
+    sha: "d16374b51615dfa5c71ca29f85483510880adfed"
     version: "6"
     state: tag-aligned
     kind: release
@@ -175,7 +175,7 @@ subprojects:
       ikm-reasoner subproject.
     repo: https://github.com/ikmdev/ikm-reasoner.git
     branch: main
-    sha: "55aefcee894eaee4f8c93af41c24ec98455d6f05"
+    sha: "e45b1f8a54b4912ea0ffd2c2ae71c13ab7e32951"
     version: 0.40.1-SNAPSHOT
     groupId: dev.ikm.elk
     # ── managed: depends-on is derived from POMs by ws goals; build edges are machine-owned, other relationships are preserved (ike-issues#964) ──
@@ -289,7 +289,7 @@ subprojects:
       tinkar-core subproject.
     repo: https://github.com/ikmdev/tinkar-core.git
     branch: main
-    sha: "b05e91a33b0d67dc41f2a7c833e01d64abcdc50f"
+    sha: "e8ab89944f516d364367be64d934b39335f8b745"
     version: 1.127.7-SNAPSHOT
     groupId: dev.ikm.tinkar
     # ── managed: depends-on is derived from POMs by ws goals; build edges are machine-owned, other relationships are preserved (ike-issues#964) ──
@@ -327,7 +327,7 @@ subprojects:
       komet subproject.
     repo: https://github.com/ikmdev/komet.git
     branch: main
-    sha: "9d3984a219882b821422dc0a606e5cf748da6f49"
+    sha: "5d2a15feb807073cec271f43a28df28b2ce24c84"
     version: 1.59.5-SNAPSHOT
     groupId: dev.ikm.komet
     # ── managed: depends-on is derived from POMs by ws goals; build edges are machine-owned, other relationships are preserved (ike-issues#964) ──
