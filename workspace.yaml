@@ -288,7 +288,7 @@ subprojects:
     description: >
       tinkar-core subproject.
     repo: https://github.com/ikmdev/tinkar-core.git
-    branch: feature/gsrs_relationships
+    branch: main
     sha: "a249bbe1c2fafa21a40c1d72bff922a63b9202f5"
     version: 1.127.7-SNAPSHOT
     groupId: dev.ikm.tinkar
