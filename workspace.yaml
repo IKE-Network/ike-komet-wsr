@@ -154,7 +154,7 @@ subprojects:
     description: >
       gRPC-backed datastore and search provider for Komet
     repo: https://github.com/icaglobal/komet-grpc-plugin.git
-    branch: main
+    branch: feature/grpc_message_size
     sha: "ddce82434a3622ee68da75139a1124c9614a7b80"
     version: 6-SNAPSHOT
     groupId: network.ike.komet
