@@ -132,7 +132,7 @@ subprojects:
       Standalone Spring Boot gRPC service exposing Tinkar APIs
     repo: https://github.com/icaglobal/tinkar-service.git
     branch: main
-    sha: "8ffe467c2bdaaccfdb31483c16af1c4b5c5e6d83"
+    sha: "4cdc4906720d35cfb7e31baf6175ff9ee71f3725"
     version: 1.0.5-SNAPSHOT
     groupId: dev.ikm.tinkar
     # ── managed: depends-on is derived from POMs by ws goals; build edges are machine-owned, other relationships are preserved (ike-issues#964) ──
@@ -155,7 +155,7 @@ subprojects:
       gRPC-backed datastore and search provider for Komet
     repo: https://github.com/icaglobal/komet-grpc-plugin.git
     branch: main
-    sha: "ddce82434a3622ee68da75139a1124c9614a7b80"
+    sha: "67cc1cdd0be4ae286be6db26918386c7eac64190"
     version: 6-SNAPSHOT
     groupId: network.ike.komet
     # ── managed: depends-on is derived from POMs by ws goals; build edges are machine-owned, other relationships are preserved (ike-issues#964) ──
@@ -223,7 +223,7 @@ subprojects:
       Add Komet Web
     repo: https://github.com/icaglobal/komet-web.git
     branch: main
-    sha: "911a167fcf1a9e550f4447c158446c3058ef985a"
+    sha: "c0fdc140cf3415f43371341b11c126e60c74961f"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
     # ── managed: depends-on is derived from POMs by ws goals; build edges are machine-owned, other relationships are preserved (ike-issues#964) ──
@@ -327,7 +327,7 @@ subprojects:
       komet subproject.
     repo: https://github.com/ikmdev/komet.git
     branch: main
-    sha: "4a3953d35bab5b205a6993d727fcb0f17b601034"
+    sha: "a8252fcd71ab6d0b5289eed943732318783e9667"
     version: 1.59.5-SNAPSHOT
     groupId: dev.ikm.komet
     # ── managed: depends-on is derived from POMs by ws goals; build edges are machine-owned, other relationships are preserved (ike-issues#964) ──
