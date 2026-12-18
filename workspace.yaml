@@ -131,7 +131,7 @@ subprojects:
     description: >
       Standalone Spring Boot gRPC service exposing Tinkar APIs
     repo: https://github.com/icaglobal/tinkar-service.git
-    branch: main
+    branch: feature/komet_web_navigator
     sha: "8ffe467c2bdaaccfdb31483c16af1c4b5c5e6d83"
     version: 1.0.5-SNAPSHOT
     groupId: dev.ikm.tinkar
