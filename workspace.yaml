@@ -222,7 +222,7 @@ subprojects:
     description: >
       Add Komet Web
     repo: https://github.com/icaglobal/komet-web.git
-    branch: main
+    branch: feature/komet_web_navigator
     sha: "911a167fcf1a9e550f4447c158446c3058ef985a"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
