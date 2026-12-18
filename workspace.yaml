@@ -155,7 +155,7 @@ subprojects:
       gRPC-backed datastore and search provider for Komet
     repo: https://github.com/icaglobal/komet-grpc-plugin.git
     branch: main
-    sha: "67cc1cdd0be4ae286be6db26918386c7eac64190"
+    sha: "a02c079edd2f86b38bf90be7c24f5934d764ff66"
     version: 6-SNAPSHOT
     groupId: network.ike.komet
     # ── managed: depends-on is derived from POMs by ws goals; build edges are machine-owned, other relationships are preserved (ike-issues#964) ──
