@@ -306,7 +306,7 @@ subprojects:
     description: >
       rocks-kb subproject.
     repo: https://github.com/ikmdev/rocks-kb.git
-    branch: feature/pattern_count
+    branch: main
     sha: "8e42e15eede133ea79dcc6e676f1afbcca74d8f9"
     version: 0.1.5-SNAPSHOT
     groupId: dev.ikm.ike
