@@ -32,7 +32,7 @@
 
     <groupId>network.ike.komet</groupId>
     <artifactId>ike-komet-wsr</artifactId>
-    <version>8-SNAPSHOT</version>
+    <version>9-SNAPSHOT</version>
     <packaging>pom</packaging>
 
     <name>ike-komet-wsr</name>
@@ -44,6 +44,11 @@
              this style, so those repositories keep one convention and
              detection sees their real release history. -->
         <ike.release.tagStyle>BARE</ike.release.tagStyle>
+        <!-- The versions that only fetch knowledge bases the tests load. The starter set is built
+             with this working set's engine and provider, so it releases after them; nothing the
+             members ship refers to one (IKE-Network/ike-issues#1280). ws:release-publish checks
+             every use. Take a property off this list when its knowledge base has a release. -->
+        <ike.release.testDataProperties>ike-starter-set.version,reasoner-test-kb.version,pizza-kb.version,snomedct-origin.version</ike.release.testDataProperties>
         <java.version>27</java.version>
         <!-- The oldest JDK 27 build this working set may be built on, in the
              spelling requireJavaVersion compares: the rule rewrites the JDK's

@@ -116,10 +116,7 @@ subprojects:
     repo: https://github.com/IKE-Network/ike-knowledge-provider.git
     branch: main
     sha: "d16374b51615dfa5c71ca29f85483510880adfed"
-    version: "6"
-    state: tag-aligned
-    kind: release
-    tag: v6
+    version: 7-SNAPSHOT
     groupId: network.ike.knowledge
     # ── managed: depends-on is derived from POMs by ws goals; build edges are machine-owned, other relationships are preserved (ike-issues#964) ──
     depends-on:
@@ -133,7 +130,7 @@ subprojects:
     repo: https://github.com/icaglobal/tinkar-service.git
     branch: main
     sha: "4cdc4906720d35cfb7e31baf6175ff9ee71f3725"
-    version: 1.0.5-SNAPSHOT
+    version: 1.0.6-SNAPSHOT
     groupId: dev.ikm.tinkar
     # ── managed: depends-on is derived from POMs by ws goals; build edges are machine-owned, other relationships are preserved (ike-issues#964) ──
     depends-on:
