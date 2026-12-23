@@ -25,7 +25,7 @@ subprojects:
     description: >
       Pandoc-style {.class #id} attribute extension for commonmark-java, aligned with AsciiDoc roles
     repo: https://github.com/ikmdev/ike-commonmark-attributes.git
-    branch: main
+    branch: feature/typing-in-place
     sha: "b0c487e0a1f5f8affb70d1e3b8a02f09d9bfa974"
     version: 1.0.5-SNAPSHOT
     groupId: network.ike.platform
@@ -38,7 +38,7 @@ subprojects:
     description: >
       komet-claude-plugin subproject.
     repo: https://github.com/knowledge-graphlet/komet-claude-plugin.git
-    branch: main
+    branch: feature/typing-in-place
     sha: "9ceb9c535e0e727741bc5cccb0e74c036f7b8b78"
     version: 7-SNAPSHOT
     groupId: network.ike.komet
@@ -63,7 +63,7 @@ subprojects:
       komet-example-rules-plugin subproject. Minimal RuleProvider rule-pack
       template (ike-issues#626).
     repo: https://github.com/knowledge-graphlet/komet-example-rules-plugin.git
-    branch: main
+    branch: feature/typing-in-place
     sha: "dd51666e1b83c60ab85f445ed3e295b432d5d59a"
     version: 6-SNAPSHOT
     groupId: network.ike.komet
@@ -83,7 +83,7 @@ subprojects:
       complex-concept clauses (supra-DL) that exceed OWL EL++, explicated to CQL
       (ike-issues#628).
     repo: https://github.com/knowledge-graphlet/complex-clause-plugin.git
-    branch: main
+    branch: feature/typing-in-place
     sha: "d0190cc659ffd058c9dbba8e4676d420b2ceb381"
     version: 6-SNAPSHOT
     groupId: network.ike.komet
@@ -102,7 +102,7 @@ subprojects:
     description: >
       tinkar-schema subproject.
     repo: https://github.com/ikmdev/tinkar-schema.git
-    branch: main
+    branch: feature/typing-in-place
     sha: "1dfc2c5ef26974ad8a450e31d53c57873955e47f"
     version: 1.43.5-SNAPSHOT
     groupId: dev.ikm.tinkar
@@ -114,7 +114,7 @@ subprojects:
     description: >
       Chronology-store implementation of the IKE knowledge-pipeline SPI
     repo: https://github.com/IKE-Network/ike-knowledge-provider.git
-    branch: main
+    branch: feature/typing-in-place
     sha: "d16374b51615dfa5c71ca29f85483510880adfed"
     version: 7-SNAPSHOT
     groupId: network.ike.knowledge
@@ -128,7 +128,7 @@ subprojects:
     description: >
       Standalone Spring Boot gRPC service exposing Tinkar APIs
     repo: https://github.com/icaglobal/tinkar-service.git
-    branch: main
+    branch: feature/typing-in-place
     sha: "4cdc4906720d35cfb7e31baf6175ff9ee71f3725"
     version: 1.0.6-SNAPSHOT
     groupId: dev.ikm.tinkar
@@ -151,7 +151,7 @@ subprojects:
     description: >
       gRPC-backed datastore and search provider for Komet
     repo: https://github.com/icaglobal/komet-grpc-plugin.git
-    branch: main
+    branch: feature/typing-in-place
     sha: "a02c079edd2f86b38bf90be7c24f5934d764ff66"
     version: 6-SNAPSHOT
     groupId: network.ike.komet
@@ -171,7 +171,7 @@ subprojects:
     description: >
       ikm-reasoner subproject.
     repo: https://github.com/ikmdev/ikm-reasoner.git
-    branch: main
+    branch: feature/typing-in-place
     sha: "e45b1f8a54b4912ea0ffd2c2ae71c13ab7e32951"
     version: 0.40.1-SNAPSHOT
     groupId: dev.ikm.elk
@@ -182,7 +182,7 @@ subprojects:
     description: >
       The sequential (32-bit) spined-array store as a Komet plugin, kept so a store on disk can be opened and migrated to the 64-bit store (ike-issues#1313)
     repo: https://github.com/komet-plugins/komet-sequential-store-plugin.git
-    branch: main
+    branch: feature/typing-in-place
     sha: "f56f0240696c7fea68a0713137422496779fdce2"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
@@ -198,7 +198,7 @@ subprojects:
     description: >
       The stamped document as a Komet plugin: AsciiDoc documents in git, read and edited line by line with each line's STAMP, on a block surface that pages and prints (ike-issues#1351)
     repo: https://github.com/komet-plugins/komet-stamped-document-plugin.git
-    branch: main
+    branch: feature/typing-in-place
     sha: "73e7ef73604087e6b8c004bb243473bea2effa6a"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
@@ -219,7 +219,7 @@ subprojects:
     description: >
       Add Komet Web
     repo: https://github.com/icaglobal/komet-web.git
-    branch: main
+    branch: feature/typing-in-place
     sha: "c0fdc140cf3415f43371341b11c126e60c74961f"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
@@ -230,7 +230,7 @@ subprojects:
     description: >
       Conceptification, ANFication and semantic indexing of stamped documents (IKE-Network/ike-issues#1372)
     repo: https://github.com/komet-plugins/komet-text-knowledge-plugin.git
-    branch: main
+    branch: feature/typing-in-place
     sha: "e5b3c0512a662e1861b96bd428bcd4c6e03179ad"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
@@ -251,7 +251,7 @@ subprojects:
     description: >
       The guided workflow as a Komet plugin: a named list of steps shown on a card beside the document the steps write, with rules that give each step's state (IKE-Network/ike-issues#1390)
     repo: https://github.com/komet-plugins/komet-guided-workflow-plugin.git
-    branch: main
+    branch: feature/typing-in-place
     sha: "8b9a7259f4849a4c8ab749d195e7184ba99f38b5"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
@@ -274,7 +274,7 @@ subprojects:
     description: >
       komet-bom subproject.
     repo: https://github.com/ikmdev/komet-bom.git
-    branch: main
+    branch: feature/typing-in-place
     sha: "6b7c090cc645179440f78a0958dd261ca447c335"
     version: 3.0.12-SNAPSHOT
     groupId: dev.ikm.komet
@@ -285,7 +285,7 @@ subprojects:
     description: >
       tinkar-core subproject.
     repo: https://github.com/ikmdev/tinkar-core.git
-    branch: main
+    branch: feature/typing-in-place
     sha: "b0b7f1aaef904f8900455d2bf4170b10d8c323e5"
     version: 1.127.7-SNAPSHOT
     groupId: dev.ikm.tinkar
@@ -303,7 +303,7 @@ subprojects:
     description: >
       rocks-kb subproject.
     repo: https://github.com/ikmdev/rocks-kb.git
-    branch: main
+    branch: feature/typing-in-place
     sha: "db24f15f62e35bf473ef1b0ce604edcfe8e89a4c"
     version: 0.1.5-SNAPSHOT
     groupId: dev.ikm.ike
@@ -323,7 +323,7 @@ subprojects:
     description: >
       komet subproject.
     repo: https://github.com/ikmdev/komet.git
-    branch: main
+    branch: feature/typing-in-place
     sha: "a28e0a9627be8f3ecde993e6a8ef4fd862629371"
     version: 1.59.5-SNAPSHOT
     groupId: dev.ikm.komet
@@ -338,7 +338,7 @@ subprojects:
     description: >
       komet-desktop subproject.
     repo: https://github.com/ikmdev/komet-desktop.git
-    branch: main
+    branch: feature/typing-in-place
     sha: "e145857af75f89d81c767a6c497830ddddbffe94"
     version: 3.0.6-SNAPSHOT
     groupId: dev.ikm.komet
