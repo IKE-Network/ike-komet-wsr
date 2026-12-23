@@ -326,7 +326,7 @@ subprojects:
     description: >
       komet subproject.
     repo: https://github.com/ikmdev/komet.git
-    branch: main
+    branch: feature/grpc_fetch_failures
     sha: "7a6b8a144a8c301016a97e0c7cf75faec25dbbff"
     version: 1.59.5-SNAPSHOT
     groupId: dev.ikm.komet
