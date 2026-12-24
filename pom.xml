@@ -26,7 +26,7 @@
     <parent>
         <groupId>network.ike.platform</groupId>
         <artifactId>ike-parent</artifactId>
-        <version>246</version>
+        <version>247</version>
         <relativePath/>
     </parent>
 
@@ -154,12 +154,12 @@
         <subproject>komet-web</subproject>
         <subproject>komet-text-knowledge-plugin</subproject>
         <subproject>komet-guided-workflow-plugin</subproject>
+        <subproject>komet-kourier-plugin</subproject>
         <subproject>komet-bom</subproject>
         <subproject>tinkar-core</subproject>
         <subproject>rocks-kb</subproject>
         <subproject>komet</subproject>
         <subproject>komet-desktop</subproject>
-        <subproject>komet-kourier-plugin</subproject>
     </subprojects>
 
 </project>
