@@ -25,7 +25,7 @@ subprojects:
     description: >
       Pandoc-style {.class #id} attribute extension for commonmark-java, aligned with AsciiDoc roles
     repo: https://github.com/ikmdev/ike-commonmark-attributes.git
-    branch: feature/discard-edit
+    branch: main
     sha: "7263aa962bfa4d268878f7c04198295d1746bc9c"
     version: 1.0.5-SNAPSHOT
     groupId: network.ike.platform
@@ -38,7 +38,7 @@ subprojects:
     description: >
       komet-claude-plugin subproject.
     repo: https://github.com/knowledge-graphlet/komet-claude-plugin.git
-    branch: feature/discard-edit
+    branch: main
     sha: "fa1b67add0d20942b72bc9d3a7f223c0a0a33179"
     version: 7-SNAPSHOT
     groupId: network.ike.komet
@@ -63,7 +63,7 @@ subprojects:
       komet-example-rules-plugin subproject. Minimal RuleProvider rule-pack
       template (ike-issues#626).
     repo: https://github.com/knowledge-graphlet/komet-example-rules-plugin.git
-    branch: feature/discard-edit
+    branch: main
     sha: "cdd1f354c8a56d5886ec7cc380a84e42e2928b53"
     version: 6-SNAPSHOT
     groupId: network.ike.komet
@@ -83,7 +83,7 @@ subprojects:
       complex-concept clauses (supra-DL) that exceed OWL EL++, explicated to CQL
       (ike-issues#628).
     repo: https://github.com/knowledge-graphlet/complex-clause-plugin.git
-    branch: feature/discard-edit
+    branch: main
     sha: "4464f4d1d5e935bf925cb961e7b5898d08c3aeef"
     version: 6-SNAPSHOT
     groupId: network.ike.komet
@@ -102,7 +102,7 @@ subprojects:
     description: >
       tinkar-schema subproject.
     repo: https://github.com/ikmdev/tinkar-schema.git
-    branch: feature/discard-edit
+    branch: main
     sha: "510cebcfde9ee645e5df77a84a5f68bcbd7edbeb"
     version: 1.43.5-SNAPSHOT
     groupId: dev.ikm.tinkar
@@ -114,7 +114,7 @@ subprojects:
     description: >
       Chronology-store implementation of the IKE knowledge-pipeline SPI
     repo: https://github.com/IKE-Network/ike-knowledge-provider.git
-    branch: feature/discard-edit
+    branch: main
     sha: "8c9b92a1a0f826076c3955f3043d51503d334f97"
     version: 7-SNAPSHOT
     groupId: network.ike.knowledge
@@ -128,7 +128,7 @@ subprojects:
     description: >
       Standalone Spring Boot gRPC service exposing Tinkar APIs
     repo: https://github.com/icaglobal/tinkar-service.git
-    branch: feature/discard-edit
+    branch: main
     sha: "b533b0b26e717ade0ff4c780692dcfd5ba40f2fc"
     version: 1.0.6-SNAPSHOT
     groupId: dev.ikm.tinkar
@@ -151,7 +151,7 @@ subprojects:
     description: >
       gRPC-backed datastore and search provider for Komet
     repo: https://github.com/icaglobal/komet-grpc-plugin.git
-    branch: feature/discard-edit
+    branch: main
     sha: "08af3236c58f17dbf919de2203045550229a581e"
     version: 6-SNAPSHOT
     groupId: network.ike.komet
@@ -171,7 +171,7 @@ subprojects:
     description: >
       ikm-reasoner subproject.
     repo: https://github.com/ikmdev/ikm-reasoner.git
-    branch: feature/discard-edit
+    branch: main
     sha: "c97fb9c733a2be5ce41f55a7d237760de16733cf"
     version: 0.40.1-SNAPSHOT
     groupId: dev.ikm.elk
@@ -182,7 +182,7 @@ subprojects:
     description: >
       The sequential (32-bit) spined-array store as a Komet plugin, kept so a store on disk can be opened and migrated to the 64-bit store (ike-issues#1313)
     repo: https://github.com/komet-plugins/komet-sequential-store-plugin.git
-    branch: feature/discard-edit
+    branch: main
     sha: "a60b98efc8cd6d30a13c304bbee363c023800602"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
@@ -198,7 +198,7 @@ subprojects:
     description: >
       The stamped document as a Komet plugin: AsciiDoc documents in git, read and edited line by line with each line's STAMP, on a block surface that pages and prints (ike-issues#1351)
     repo: https://github.com/komet-plugins/komet-stamped-document-plugin.git
-    branch: feature/discard-edit
+    branch: main
     sha: "c000241ffc0a12d774ca54d27fae94fbd1587693"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
@@ -219,7 +219,7 @@ subprojects:
     description: >
       Add Komet Web
     repo: https://github.com/icaglobal/komet-web.git
-    branch: feature/discard-edit
+    branch: main
     sha: "427168ca9e6ffa7578e490ce696ebb4ef4fdb6f0"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
@@ -230,7 +230,7 @@ subprojects:
     description: >
       Conceptification, ANFication and semantic indexing of stamped documents (IKE-Network/ike-issues#1372)
     repo: https://github.com/komet-plugins/komet-text-knowledge-plugin.git
-    branch: feature/discard-edit
+    branch: main
     sha: "5ee8b80240258b0594b60dd1d281109514ae7dae"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
@@ -251,7 +251,7 @@ subprojects:
     description: >
       The guided workflow as a Komet plugin: a named list of steps shown on a card beside the document the steps write, with rules that give each step's state (IKE-Network/ike-issues#1390)
     repo: https://github.com/komet-plugins/komet-guided-workflow-plugin.git
-    branch: feature/discard-edit
+    branch: main
     sha: "89ca95fabf9d0fb2af7799013bbe1e703494a0bc"
     version: "1-SNAPSHOT"
     groupId: network.ike.komet
@@ -288,7 +288,7 @@ subprojects:
     description: >
       komet-bom subproject.
     repo: https://github.com/ikmdev/komet-bom.git
-    branch: feature/discard-edit
+    branch: main
     sha: "5211fb35c2c60f78e84166e06180da23aefb5163"
     version: 3.0.12-SNAPSHOT
     groupId: dev.ikm.komet
@@ -299,7 +299,7 @@ subprojects:
     description: >
       tinkar-core subproject.
     repo: https://github.com/ikmdev/tinkar-core.git
-    branch: feature/discard-edit
+    branch: main
     sha: "c033be7e2a1fa2bf17284a82752c9d8518faf1db"
     version: 1.127.7-SNAPSHOT
     groupId: dev.ikm.tinkar
@@ -317,7 +317,7 @@ subprojects:
     description: >
       rocks-kb subproject.
     repo: https://github.com/ikmdev/rocks-kb.git
-    branch: feature/discard-edit
+    branch: main
     sha: "ce2fb36d277ed7ef997bd65b3443a25c86053c4b"
     version: 0.1.5-SNAPSHOT
     groupId: dev.ikm.ike
@@ -337,7 +337,7 @@ subprojects:
     description: >
       komet subproject.
     repo: https://github.com/ikmdev/komet.git
-    branch: feature/discard-edit
+    branch: main
     sha: "7865739cdbfbc29871d928a1d0a504f2d753d525"
     version: 1.59.5-SNAPSHOT
     groupId: dev.ikm.komet
@@ -352,7 +352,7 @@ subprojects:
     description: >
       komet-desktop subproject.
     repo: https://github.com/ikmdev/komet-desktop.git
-    branch: feature/discard-edit
+    branch: main
     sha: "32e4b2fcf430e261c6fcf39a1bdadf8ab047d2ed"
     version: 3.0.6-SNAPSHOT
     groupId: dev.ikm.komet
