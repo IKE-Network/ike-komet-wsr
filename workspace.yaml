@@ -396,3 +396,6 @@ subprojects:
       - subproject: komet-text-knowledge-plugin
         relationship: bundle
         version-property: komet-text-knowledge-plugin.version
+      - subproject: komet-kourier-plugin
+        relationship: bundle
+        version-property: komet-kourier-plugin.version
