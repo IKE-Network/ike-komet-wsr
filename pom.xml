@@ -159,6 +159,7 @@
         <subproject>rocks-kb</subproject>
         <subproject>komet</subproject>
         <subproject>komet-desktop</subproject>
+        <subproject>komet-kourier-plugin</subproject>
     </subprojects>
 
 </project>
