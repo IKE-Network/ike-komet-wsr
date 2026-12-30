@@ -128,7 +128,7 @@ subprojects:
     description: >
       Standalone Spring Boot gRPC service exposing Tinkar APIs
     repo: https://github.com/icaglobal/tinkar-service.git
-    branch: feature/grpc_parity_first
+    branch: main
     sha: "b533b0b26e717ade0ff4c780692dcfd5ba40f2fc"
     version: 1.0.6-SNAPSHOT
     groupId: dev.ikm.tinkar
@@ -151,7 +151,7 @@ subprojects:
     description: >
       gRPC-backed datastore and search provider for Komet
     repo: https://github.com/icaglobal/komet-grpc-plugin.git
-    branch: feature/grpc_parity_first
+    branch: main
     sha: "08af3236c58f17dbf919de2203045550229a581e"
     version: 6-SNAPSHOT
     groupId: network.ike.komet
@@ -341,7 +341,7 @@ subprojects:
     description: >
       komet subproject.
     repo: https://github.com/ikmdev/komet.git
-    branch: feature/grpc_parity_first
+    branch: main
     sha: "7865739cdbfbc29871d928a1d0a504f2d753d525"
     version: 1.59.5-SNAPSHOT
     groupId: dev.ikm.komet
