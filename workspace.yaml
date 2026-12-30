@@ -151,7 +151,7 @@ subprojects:
     description: >
       gRPC-backed datastore and search provider for Komet
     repo: https://github.com/icaglobal/komet-grpc-plugin.git
-    branch: main
+    branch: feature/retry_failed_publish
     sha: "08af3236c58f17dbf919de2203045550229a581e"
     version: 6-SNAPSHOT
     groupId: network.ike.komet
@@ -341,7 +341,7 @@ subprojects:
     description: >
       komet subproject.
     repo: https://github.com/ikmdev/komet.git
-    branch: main
+    branch: feature/retry_failed_publish
     sha: "7865739cdbfbc29871d928a1d0a504f2d753d525"
     version: 1.59.5-SNAPSHOT
     groupId: dev.ikm.komet
