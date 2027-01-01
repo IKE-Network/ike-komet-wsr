@@ -440,3 +440,6 @@ subprojects:
       - subproject: komet-bpmn-plugin
         relationship: bundle
         version-property: komet-bpmn-plugin.version
+      - subproject: komet-kourier-overview-plugin
+        relationship: bundle
+        version-property: komet-kourier-overview-plugin.version
