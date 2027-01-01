@@ -291,6 +291,11 @@ subprojects:
       - subproject: komet-bom
         relationship: build
         version-property: komet-bom.version
+      - subproject: komet-stamped-document-plugin
+        relationship: build
+        version-property: komet-stamped-document-plugin.version
+      - subproject: tinkar-core
+        relationship: build
 
 
 # Optional: IntelliJ project settings shared across collaborators.
@@ -412,3 +417,6 @@ subprojects:
       - subproject: komet-kourier-plugin
         relationship: bundle
         version-property: komet-kourier-plugin.version
+      - subproject: komet-bpmn-plugin
+        relationship: bundle
+        version-property: komet-bpmn-plugin.version
