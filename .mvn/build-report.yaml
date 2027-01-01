@@ -24,7 +24,7 @@ measures:
       tuning to ratchet in.
 accepted:
   - key: model-problem/bom-import-from-reactor
-    count: 15
+    count: 16
     reason: >
       The workspace BOM (komet-bom) is a living member of the working
       set — accepted by design (IKE-WORKSPACE.md, ike-issues#977).
@@ -40,7 +40,8 @@ accepted:
       Thirteen with komet-guided-workflow-plugin (2026-11-16,
       ike-issues#1390). Fourteen with komet-kourier-plugin
       (2026-12-23, ike-issues#1506). Fifteen with
-      komet-bpmn-plugin (2026-12-31, ike-issues#1522).
+      komet-bpmn-plugin (2026-12-31, ike-issues#1522). Sixteen with
+      komet-kourier-overview-plugin (2027-01-01, ike-issues#1506).
     since: 2026-08-11
 # Console warnings matching these texts are shown but not counted.
 console:
