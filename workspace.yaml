@@ -278,6 +278,9 @@ subprojects:
         relationship: build
       - subproject: komet
         relationship: build
+      - subproject: komet-bpmn-plugin
+        relationship: build
+        version-property: komet-bpmn-plugin.version
 
   komet-bpmn-plugin:
     description: >
